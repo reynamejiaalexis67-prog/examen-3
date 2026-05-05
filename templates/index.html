@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+   <title>Inicio</title>
+   <link rel="stylesheet" href="{{url_for('static',filename='css/styles.css')}}">
+  </head>
+<!-- creamos nuestra portada de la pagina -->
+   <body>
+       <div class="contenedor">
+       
+                <h1>Bienvenido</h1>
+                <legend>¿Ingresa tu cuanto deceas ganar?</legend> 
+                    <input type="text">
+                <legend>ingresa tu primer nuemro ganador</legend> 
+                <input type="text">
+
+                <legend>ingresa tu segundo numero ganador </legend>
+                    <input type="text">
+
+                <legend> ingresa tu tercer numero ganadort </legend>
+                <input type="text">
+                
+                        <button class="boton-formulario">Aceptar </button> 
+                        
+       
+    </from>           
+    {% if respuesta is not none %}
+        {% if resultado %}
+          
+            El número es correcto
+           
+        
+        {% else %}
+         
+            El número es incorrecto
+            
+        {% endif %}
+      {% endif %}
+           </div>
+   </body>
+</html>

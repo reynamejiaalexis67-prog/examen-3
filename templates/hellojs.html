@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+     <title>Inicio</title>
+     <link rel="stylesheet" href="{{url_for('static',filename='css/styles.css')}}">
+  </head>
+<!-- creamos nuestra portada de la pagina -->
+<!-- DOM= document object model -->
+   <body>
+       <div class="contenedor">
+       
+                <h1>Bienvenido a mi hola mundo </h1>
+                <label>¿your name is?</label> 
+                <input type="text" id="texto-nombre">
+              
+                <button class="boton-formulario" id="btn-aceptar" onclick="saludar()">Aceptar </button> 
+       </div>
+       <script src="{{ url_for('static', filename='js/scripts.js') }}"></script>
+       <div class="contenedor">
+      
+       
+                <h1>calculadora </h1>
+                <label>ingresa un primer valor </label> 
+                <input type="number" id="valor1">
+
+                <label>ingresa un segundo valor </label> 
+                <input type="number" id="valor2">
+              
+                <button  type="submit" class="boton-formulario" id="sumar" onclick="sumar()" >sumar </button> 
+
+        </div>
+       <!-- src significa source, es decir,la fuente (del recurso)-->
+
+   </body>
+</html>
